@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Cache files
+cache/
+
+# Data files
+twitter_combined.txt
+
+# PDF files
+2003_Maximizing the Spread of Influence through a Social Network.pdf
+
+# Plot and result files
+plots/
+results/
+
+# Markdown files
+PROJECT_REPORT.md
+QUICK_START_FULL_DATASET.md
+README_FULL_DATASET.md
+README_PROGRESS.md
+
+# Bat and Powershell scripts
+run_full_dataset.bat
+run_full_dataset.ps1
+
+# LaTex files
+acronyms.tex
+conclusion.tex
+EXPERIMENTS_RESULTS_SECTION.tex
+METHODOLOGY_SECTION.tex
